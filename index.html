@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#f3efe7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0d1015" media="(prefers-color-scheme: dark)">
+<meta name="description" content="派对小局 iOS App 的技术支持与隐私政策入口：完全离线、不收集个人数据。">
+<title>派对小局 · 支持与隐私</title>
+<style>
+:root{
+  color-scheme:light dark;
+  --bg:#f3efe7;
+  --card:#fffdf9;
+  --text:#1f1c18;
+  --muted:#716a61;
+  --line:#e6ded2;
+  --accent:#e35d42;
+  --accent-soft:#fbeae3;
+  --gold:#b7842e;
+  --shadow:0 22px 60px rgba(75,50,25,.10);
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --bg:#0d1015;
+    --card:#161a20;
+    --text:#f4eee5;
+    --muted:#a8a096;
+    --line:#2a3039;
+    --accent:#ff8168;
+    --accent-soft:#2a1b18;
+    --gold:#e0b15e;
+    --shadow:none;
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  padding:26px 18px 54px;
+  font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Helvetica Neue",Arial,sans-serif;
+  line-height:1.78;
+  font-size:16px;
+  color:var(--text);
+  background:
+    radial-gradient(900px 520px at 12% -8%, rgba(227,93,66,.14), transparent 62%),
+    radial-gradient(800px 520px at 100% 8%, rgba(183,132,46,.12), transparent 58%),
+    var(--bg);
+  -webkit-text-size-adjust:100%;
+}
+.wrap{max-width:860px;margin:0 auto}
+a{color:var(--accent);text-underline-offset:3px}
+a:focus-visible,summary:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:4px}
+.top{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:20px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:11px;font-weight:750;letter-spacing:.01em}
+.logo{
+  width:40px;height:40px;border-radius:13px;
+  display:grid;place-items:center;
+  color:#2a1f18;font-size:17px;font-weight:800;
+  background:linear-gradient(135deg,#f8e7c9,#f2c9b9);
+  box-shadow:0 4px 14px rgba(87,53,29,.16);
+}
+.brand small{display:block;font-size:10px;line-height:1.3;letter-spacing:.14em;color:var(--muted);font-weight:600}
+.badge{font-size:12px;color:var(--muted);border:1px solid var(--line);border-radius:999px;padding:6px 11px;white-space:nowrap}
+.nav{display:flex;gap:14px;flex-wrap:wrap;font-size:13px}
+.nav a{color:var(--muted);text-decoration:none}
+.nav a:hover{color:var(--accent)}
+.card{
+  background:var(--card);
+  border:1px solid var(--line);
+  border-radius:24px;
+  padding:clamp(24px,4.5vw,46px);
+  box-shadow:var(--shadow);
+}
+.eyebrow{font-size:11px;letter-spacing:.2em;font-weight:750;color:var(--accent);margin:0 0 10px}
+h1{font-size:clamp(36px,7.2vw,58px);line-height:1.08;letter-spacing:-.045em;margin:0 0 12px;font-weight:800}
+h2{font-size:19px;line-height:1.45;margin:34px 0 10px;padding-left:12px;border-left:3px solid var(--accent)}
+h3{font-size:16px;margin:22px 0 6px}
+p,li{font-size:15px}
+.lede{color:var(--muted);font-size:16.5px;max-width:650px;margin:0}
+.sub{color:var(--muted);font-size:13.5px;margin:0}
+.muted{color:var(--muted)}
+.small{font-size:13px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.tag{font-size:12.5px;font-weight:650;color:var(--accent);background:var(--accent-soft);border-radius:999px;padding:6px 10px}
+.entries{display:grid;gap:12px;margin-top:28px}
+.entry{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:19px 20px;border:1px solid var(--line);border-radius:16px;text-decoration:none;color:var(--text);background:rgba(255,255,255,.26);transition:border-color .16s ease,transform .16s ease}
+.entry:hover{border-color:var(--accent);transform:translateY(-1px)}
+.entry strong{display:block;font-size:16.5px}
+.entry span{display:block;color:var(--muted);font-size:13px;margin-top:2px}
+.arrow{color:var(--accent);font-size:23px;line-height:1;flex:0 0 auto}
+.box{background:var(--accent-soft);border:1px solid rgba(227,93,66,.22);border-radius:14px;padding:15px 17px;margin:20px 0;font-size:14.5px}
+.box strong{font-weight:750}
+.contact{background:linear-gradient(135deg,rgba(227,93,66,.10),rgba(183,132,46,.10));border:1px solid var(--line);border-radius:16px;padding:18px 20px;margin-top:24px}
+.contact p{margin:0}
+.big{font-size:19px;font-weight:750;margin-top:4px!important}
+.faq-intro{color:var(--muted);font-size:14px;margin-top:2px}
+details{border-top:1px solid var(--line);padding:17px 0}
+details:last-of-type{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;list-style:none;display:flex;align-items:flex-start;justify-content:space-between;gap:18px;font-weight:650;font-size:15.5px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--accent);font-size:21px;line-height:1;font-weight:500;flex:0 0 auto;margin-top:2px}
+details[open] summary::after{content:"−"}
+details p{margin:10px 0 0;color:var(--muted);font-size:14.5px}
+details ul{margin:10px 0 0;padding-left:20px;color:var(--muted);font-size:14.5px}
+details li{margin:5px 0}
+footer{margin-top:30px;padding-top:18px;border-top:1px solid var(--line);display:flex;align-items:flex-start;justify-content:space-between;gap:12px;flex-wrap:wrap;color:var(--muted);font-size:12.5px}
+footer a{color:var(--muted);text-decoration:none}
+footer a:hover{color:var(--accent)}
+.bundle{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:11.5px;letter-spacing:-.01em}
+ul{padding-left:21px}
+li{margin:5px 0}
+.note{color:var(--muted);font-size:13px}
+@media (max-width:560px){
+  body{padding:18px 12px 40px}
+  .card{border-radius:20px;padding:24px 20px}
+  .top{gap:10px}
+  .nav{width:100%;justify-content:flex-start}
+  h1{font-size:38px}
+  .entry{padding:16px}
+  footer{display:block}
+  footer .bundle{display:block;margin-top:6px}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="top">
+  <div class="brand">
+    <div class="logo" aria-hidden="true">局</div>
+    <div>派对小局<small>PARTY GAMES · OFFLINE</small></div>
+  </div>
+  <span class="badge">18+ · 完全离线</span>
+</header>
+
+<main>
+  <section class="card">
+    <nav class="nav" aria-label="页面导航"><a href="index.html" aria-current="page" style="color:var(--accent)">首页</a><a href="support.html">支持</a><a href="privacy.html">隐私</a></nav>
+    <p class="eyebrow">SUPPORT &amp; PRIVACY</p>
+    <h1>一台手机，<br>随时开局。</h1>
+    <p class="lede">数字炸弹、定时炸弹、789 骰子——为成年人朋友聚会准备的离线小游戏合集。无需注册，也无需设置玩家，拿起手机就能开始。</p>
+    <div class="tags" aria-label="产品特点">
+      <span class="tag">完全离线</span>
+      <span class="tag">无账号</span>
+      <span class="tag">无广告</span>
+      <span class="tag">不收集数据</span>
+    </div>
+
+    <div class="entries">
+      <a class="entry" href="support.html">
+        <div><strong>技术支持与常见问题</strong><span>玩法、15 秒限时、键盘确认、数据与设置</span></div>
+        <span class="arrow" aria-hidden="true">→</span>
+      </a>
+      <a class="entry" href="privacy.html">
+        <div><strong>隐私政策</strong><span>了解本 App 如何处理你的数据</span></div>
+        <span class="arrow" aria-hidden="true">→</span>
+      </a>
+    </div>
+
+    <div class="contact">
+      <p class="small muted">需要帮助？</p>
+      <p class="big"><a href="mailto:593891991@qq.com?subject=%E6%B4%BE%E5%AF%B9%E5%B0%8F%E5%B1%80%20%E6%94%AF%E6%8C%81">593891991@qq.com</a></p>
+      <p class="small muted">通常会在 2 个工作日内回复。发邮件时请附上机型、iOS 版本和 App 版本。</p>
+    </div>
+
+    <footer>
+      <span>版本 1.0.0（Build 1） · 仅限 18+ · 本页仅用于 App Store 商店元数据</span>
+      <span class="bundle">Bundle ID: com.zhangxiao.partygames</span>
+    </footer>
+  </section>
+</main>
+
+</div>
+</body>
+</html>
